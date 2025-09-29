@@ -1,0 +1,13 @@
+x=5
+y=3.14
+z=3+4j
+a=True
+print(x)
+print(y)
+print(z)
+print(a)
+name="Raazia"
+print('name')
+print(name)
+print(name[0])
+print(type[name])
